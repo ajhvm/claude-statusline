@@ -8,18 +8,27 @@ Ctx ████░░░░░░ 42% | 5h ██░░░░░░ 25% (3h 12m
 
 ## Install
 
+**macOS / Linux**
 ```bash
 git clone https://github.com/ajhvm/claude-statusline.git
 cd claude-statusline
 bash install.sh
 ```
 
-The installer copies `statusline-command.sh` to `~/.claude/` and adds the `statusLine` config to `~/.claude/settings.json` (creating or merging as needed).
+**Windows (PowerShell)**
+```powershell
+git clone https://github.com/ajhvm/claude-statusline.git
+cd claude-statusline
+.\install.ps1
+```
+
+The installer copies the status line script to `~/.claude/` and adds the `statusLine` config to `~/.claude/settings.json` (creating or merging as needed).
 
 ## Requirements
 
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code)
-- `jq` (for install script to merge into existing settings; the status line script also uses it at runtime)
+**macOS / Linux:** `jq`
+
+**Windows:** PowerShell 5.1+ (built into Windows 10/11 — no extra dependencies)
 
 ## What it shows
 
