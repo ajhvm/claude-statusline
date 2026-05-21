@@ -27,6 +27,10 @@ function Time-Remaining {
 
 $parts = New-Object System.Collections.Generic.List[string]
 
+if ($data -and $data.model -and $data.model.display_name) {
+    $parts.Add($data.model.display_name)
+}
+
 if ($data -and $data.context_window -and ($null -ne $data.context_window.used_percentage)) {
     $pct = [double]$data.context_window.used_percentage
     $pctInt = [int][Math]::Round($pct)
